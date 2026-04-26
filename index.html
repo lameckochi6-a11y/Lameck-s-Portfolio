@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lameck's Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/7feb0b1261.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+           <nav>
+            <img src="images/logo.jpg" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+           </nav>
+           <div class="header-text">
+           <p> UI/UX Developer</p>
+           <h1>Hi, I'm <span>Lameck</span><br>Ochieng from Kenya</h1>
+           </div>
+        </div>
+    </div>
+    <!------------about--------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.jpg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am a passionate and self-driven developer with a strong interest in building practical and impactful digital solutions. I enjoy turning ideas into functional, user-friendly applications and continuously improving my skills in programming and problem-solving. With a growing foundation in web development and technology, I am committed to learning, adapting, and delivering high-quality work. I thrive in challenging environments and aim to create innovative solutions that make a real difference</p>
+               <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links"  onclick="opentab('experience')">Experience</p>
+                <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Designing WEb/App interfaces</li>
+                        <li><span>Web Development</span><br>DWEb app Development</li>
+                        <li><span>App Development</span><br>Building Android/IOS apps</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2026</span><br>Provided basic IT support and web design services for small clients</li>
+                        <li><span>2025</span><br>Collaborated on a group project to design and implement a simple database system</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2025</span><br>Joined Karatina Uiversity School of computing and informatics in IT program</li>
+                        <li><span>2024</span><br>Completed my Highschool and started online course on Web Development and Programming fundamentals</li>
+                        <li><span>2020</span><br>Joined Gideons Highschool</li>
+                    </ul>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- -------services----- -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+               <h2> Web design</h2>
+               <p>I provide end-to-end web design solutions, creating fast, responsive, and visually engaging websites that not only look great but also deliver results. My focus is on user experience, performance, and modern design standards</p>
+               <a href="#">Learn more</a>
+            </div>
+             <div>
+                <i class="fa-solid fa-crop-simple"></i>
+               <h2>UI/UX design</h2>
+               <p>I design simple and user-friendly interfaces that make websites and applications easy to use and visually appealing</p>
+               <a href="#">Learn more</a>
+            </div>
+             <div>
+                <i class="fa-brands fa-app-store"></i>
+               <h2> App design</h2>
+               <p>I design simple and user-friendly mobile app interfaces that are easy to use and visually appealing</p>
+               <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ------------portfolio-------- -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png">
+                <div class="layer">
+                    <h3>Calculator App</h3>
+                    <p>The app enables users to do calculations.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-3.png">
+                <div class="layer">
+                    <h3>Login Systems</h3>
+                    <p>The system that enables one to sign in attendance.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            </div>
+            <div class="work">
+                <img src="images/work-4.png">
+                <div class="layer">
+                    <h3>Simple Weather App</h3>
+                    <p>The app that enables one to<br> check weather,temperature,humidity<br> and windspeed of a place.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+</div>
+<!-- ------------contact-------- -->
+ <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>lameckochi6@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>0115545365</p>
+                <div class="social-icons">
+                    <a href="httpts:facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-github"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright  © Lameck@2026<i class="fa-solid fa-heart"></i></p>
+    </div>
+ </div>
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+         for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+
+    }
+
+</script>
+
+<script>
+    var sidemenu = document.getElementById("sidemenu");
+    function openmenu(){
+       sidemenu.style.right = "0";
+    }
+      function closemenu(){
+       sidemenu.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>
